@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PNC Lost &amp; Found Portal Campus</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Pure CSS Sidebar Toggle -->
+    <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle-input">
+    <label for="sidebar-toggle" class="sidebar-backdrop" aria-label="Tutup Menu"></label>
+
+    <div class="app-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-brand">
+                <label for="sidebar-toggle" class="sidebar-close-btn" title="Tutup Sidebar">&times;</label>
+                <div class="brand-logo-container">
+                    <img src="assets/images/Logo-PNC-3.png" alt="Logo PNC" class="sidebar-logo">
+                    <div class="brand-text">
+                        <span class="brand-title">PNC Lost &amp; Found</span>
+                        <span class="brand-tag">PORTAL KAMPUS</span>
+                    </div>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <span class="nav-category">Menu Utama</span>
+                <a href="index.html" class="nav-link active">
+                    <span>Beranda &amp; Laporan</span>
+                </a>
+                <a href="#daftar-laporan" class="nav-link">
+                    <span>Daftar Barang</span>
+                </a>
+                <a href="#panduan" class="nav-link">
+                    <span>Panduan Klaim</span>
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="login.php" class="logout-btn" title="Mode Dinamis PHP (Localhost)">
+                    <span>Mode Server (PHP)</span>
+                </a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <div class="main-wrapper">
+            <header class="topbar">
+                <div class="topbar-left">
+                    <label for="sidebar-toggle" class="sidebar-toggle-btn" aria-label="Buka Menu">
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                        <span class="hamburger-bar"></span>
+                    </label>
+                    <div class="topbar-title">
+                        <h1>PNC Lost &amp; Found Portal</h1>
+                        <p>Sistem Informasi Barang Hilang &amp; Ditemukan — Politeknik Negeri Cilacap</p>
+                    </div>
+                </div>
+            </header>
+
+            <main>
+                <!-- Hero Section -->
+                <section>
+                    <h2>Selamat Datang di Portal PNC Lost &amp; Found</h2>
+                    <p>
+                        Layanan terpusat bagi sivitas akademika PNC untuk memantau informasi barang hilang maupun barang temuan di lingkungan kampus.
+                    </p>
+                </section>
+
+                <!-- Search Section (Preview UI) -->
+                <section>
+                    <form action="#daftar-laporan" method="get">
+                        <div>
+                            <label for="search">Kata Kunci Barang</label>
+                            <input type="search" id="search" name="q" placeholder="Contoh: Kunci motor, KTM, Charger laptop...">
+                        </div>
+                        <div>
+                            <label for="kategori">Kategori</label>
+                            <select id="kategori" name="kategori">
+                                <option value="">Semua Kategori</option>
+                                <option value="elektronik">Elektronik</option>
+                                <option value="dokumen">Dokumen &amp; Kartu</option>
+                                <option value="aksesoris">Aksesoris &amp; Tas</option>
+                                <option value="kunci">Kunci &amp; Kendaraan</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="status">Status</label>
+                            <select id="status" name="status">
+                                <option value="">Semua Status</option>
+                                <option value="hilang">Hilang</option>
+                                <option value="ditemukan">Ditemukan</option>
+                            </select>
+                        </div>
+                        <button type="submit">Cari Barang</button>
+                    </form>
+                </section>
+
+                <!-- Daftar Laporan -->
+                <section class="reports-section" id="daftar-laporan">
+                    <h2>Laporan Terbaru</h2>
+
+                    <article>
+                        <header>
+                            <h3>Ditemukan: Kunci Motor Honda + Gantungan Biru</h3>
+                            <p><small>Kategori: Kunci &amp; Kendaraan &bull; Lokasi: Parkiran Gedung Utama &bull; Status: Diamankan di Pos Satpam</small></p>
+                        </header>
+                        <figure>
+                            <img src="assets/images/default-item.svg" alt="Ilustrasi Kunci Motor">
+                            <figcaption>Ditemukan di area parkir barat sekitar pukul 10.30 WIB dan telah diserahkan ke petugas keamanan.</figcaption>
+                        </figure>
+                        <p><strong>Ciri-ciri:</strong> Kunci kontak Honda dengan gantungan karet berwarna biru bertuliskan PNC.</p>
+                        <a href="#panduan">Lihat Prosedur Pengambilan</a>
+                    </article>
+
+                    <article>
+                        <header>
+                            <h3>Hilang: Dompet Kulit Hitam (Berisi KTM &amp; STNK)</h3>
+                            <p><small>Kategori: Dokumen &amp; Kartu &bull; Lokasi: Ruang Lab Komputer Lt. 2 &bull; Status: Dicari</small></p>
+                        </header>
+                        <figure>
+                            <img src="assets/images/default-item.svg" alt="Ilustrasi Dompet">
+                            <figcaption>Terakhir terlihat setelah sesi praktikum siang hari.</figcaption>
+                        </figure>
+                        <p><strong>Ciri-ciri:</strong> Dompet lipat warna hitam berisi Kartu Tanda Mahasiswa dan STNK motor.</p>
+                        <a href="#panduan">Hubungi Pos Satpam</a>
+                    </article>
+                </section>
+
+                <!-- Aside Panduan -->
+                <aside id="panduan">
+                    <h3>Panduan Klaim Barang</h3>
+                    <p>1. Datangi Pos Satpam Utama kampus dengan membawa KTM atau identitas resmi.</p>
+                    <p>2. Sebutkan ciri spesifik barang yang hilang untuk proses verifikasi petugas.</p>
+                    <p>3. Tandatangani Berita Acara Serah Terima setelah barang diverifikasi.</p>
+                    <p><small><em>Catatan: Halaman ini adalah versi pratinjau statis untuk GitHub Pages. Untuk input laporan &amp; login database, jalankan <code>index.php</code> melalui Laragon/XAMPP.</em></small></p>
+                </aside>
+            </main>
+
+            <footer>
+                &copy; 2026 PNC Lost &amp; Found Portal Campus — Tim Mahasiswa
+            </footer>
+        </div>
+    </div>
+</body>
+</html>
